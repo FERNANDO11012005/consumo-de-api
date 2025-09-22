@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* App shell tweaks */
+html, body, #root {
+  height: 100%;
+}
+
+/* Background gradient + subtle pattern */
+html, body {
+  background: linear-gradient(180deg, #f7fafc 0%, #eef2f7 50%, #e9eef5 100%);
+}
+
+/* optional subtle pattern overlay using CSS variables */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 25% 10%, rgba(0,0,0,0.04) 0 1px, transparent 1px),
+    radial-gradient(circle at 75% 90%, rgba(0,0,0,0.03) 0 1px, transparent 1px);
+  background-size: 24px 24px, 28px 28px;
+  mix-blend-mode: normal;
+}
